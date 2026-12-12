@@ -44,8 +44,8 @@ button { font: inherit; cursor: pointer; }
 .prose { width: min(100% - 2.5rem, 48rem); margin-inline: auto; overflow-wrap: anywhere; }
 .site-header { border-top: 3px solid var(--gold); border-bottom: 1px solid var(--line); }
 .masthead { display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 1rem; padding-block: .85rem; }
-.wordmark { font: 700 clamp(1.35rem, 4vw, 1.65rem)/1.2 var(--serif); text-decoration: none; letter-spacing: -.045em; }
-.wordmark span { color: var(--gold); }
+.wordmark { display: inline-flex; align-items: center; gap: .55rem; justify-self: start; font: 700 clamp(1.35rem, 4vw, 1.65rem)/1.2 var(--serif); text-decoration: none; letter-spacing: -.045em; }
+.brand-emblem { display: block; flex: none; width: 2.65rem; height: auto; }
 .masthead nav, .site-footer nav { display: flex; flex-wrap: wrap; gap: .25rem 1.15rem; align-items: center; }
 .masthead nav { grid-row: 2; grid-column: 1 / -1; margin-top: .55rem; }
 .masthead nav a, .site-footer nav a { font-size: .9rem; }
@@ -96,6 +96,9 @@ p { margin: 0 0 1em; }
 .empty-state, .notice { border-left: 3px solid var(--gold); padding: 1rem 1.25rem; }
 .site-footer { padding-block: 2.2rem; border-top: 1px solid var(--line); }
 .footer-grid { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: start; gap: 1rem 2rem; }
+.footer-grid > div { min-width: 0; }
+.footer-brand { display: block; width: min(21rem, 100%); }
+.footer-brand svg { display: block; width: 100%; height: auto; }
 .site-footer p { margin: .5rem 0 0; font-size: .9rem; }
 .page { padding-block: clamp(2.8rem, 7vw, 5.4rem); }
 .page h1 { font-size: clamp(2.5rem, 6vw, 4.1rem); }

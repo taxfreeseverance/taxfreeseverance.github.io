@@ -6,6 +6,7 @@ import Giscus from './components/Giscus.vue'
 import YouTube from './components/YouTube.vue'
 
 const { page, frontmatter: fm, isDark } = useData()
+const brandArtwork = '/tax-free-severance-logo.png'
 const route = useRoute()
 const ready = ref(false)
 onMounted(() => { ready.value = true })
@@ -28,7 +29,12 @@ function dateLabel(date: string) {
   <a class="skip" href="#main-content">Skip to content</a>
   <header class="site-header">
     <div class="wrap masthead">
-      <a class="wordmark" href="/">Tax-Free Severance<span aria-hidden="true">.</span></a>
+      <a class="wordmark" href="/">
+        <svg class="brand-emblem" viewBox="180 214 306 330" aria-hidden="true" focusable="false">
+          <image :href="brandArtwork" width="1344" height="756" />
+        </svg>
+        <span>Tax-Free Severance</span>
+      </a>
       <nav aria-label="Primary">
         <a v-for="[label, link] in navigation" :key="link" :href="link"
           :aria-current="link === path && !page.isNotFound ? 'page' : undefined"
@@ -92,7 +98,11 @@ function dateLabel(date: string) {
   <footer class="site-footer">
     <div class="wrap footer-grid">
       <div>
-        <a class="wordmark" href="/">Tax-Free Severance<span aria-hidden="true">.</span></a>
+        <a class="footer-brand" href="/" aria-label="Tax-Free Severance home. Protecting Nation Builders.">
+          <svg viewBox="174 200 994 352" aria-hidden="true" focusable="false">
+            <image :href="brandArtwork" width="1344" height="756" />
+          </svg>
+        </a>
         <p>Independent public-interest initiative<br>Founded in December 2026</p>
       </div>
       <nav aria-label="Footer">
