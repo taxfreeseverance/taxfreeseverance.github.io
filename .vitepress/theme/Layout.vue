@@ -33,7 +33,7 @@ function dateLabel(date: string) {
         <svg class="brand-emblem" viewBox="180 214 306 330" aria-hidden="true" focusable="false">
           <image :href="brandArtwork" width="1344" height="756" />
         </svg>
-        <span>Tax-Free Severance</span>
+        <span>Tax Free Severance</span>
       </a>
       <nav aria-label="Primary">
         <a v-for="[label, link] in navigation" :key="link" :href="link"
@@ -98,7 +98,7 @@ function dateLabel(date: string) {
   <footer class="site-footer">
     <div class="wrap footer-grid">
       <div>
-        <a class="footer-brand" href="/" aria-label="Tax-Free Severance home. Protecting Nation Builders.">
+        <a class="footer-brand" href="/" aria-label="Tax Free Severance home. Protecting Nation Builders.">
           <svg viewBox="174 200 994 352" aria-hidden="true" focusable="false">
             <image :href="brandArtwork" width="1344" height="756" />
           </svg>
